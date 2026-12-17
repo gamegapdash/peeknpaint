@@ -1,0 +1,14 @@
+# Who can decrypt the private peeknpaint-secrets repo.
+# age public keys are safe to commit. After adding or removing one, run `npm run keys:rekey`.
+# When you remove someone, also rotate the secrets they could already read.
+keys:
+  release:
+    - &anhvu age1s2e4ffg74z226v3kq0r64w2rc0ztktxfpeu5cp36kl83vmslmpwqjznzf7
+  team:
+    # - &dev_name age1...
+
+creation_rules:
+  - path_regex: \.sops\.(env|json)$
+    key_groups:
+      - age:
+          - *anhvu

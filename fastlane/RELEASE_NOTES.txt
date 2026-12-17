@@ -1,0 +1,9 @@
+# Release notes for the next build.
+# Lines starting with # are ignored.
+#
+# iOS: TestFlight "What to Test"
+# Android Play: release notes when PLAY_UPLOAD_CHANGELOGS=1
+# Android Firebase: release notes on App Distribution
+
+What's New
+1. First PeekNPaint build.

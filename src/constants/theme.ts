@@ -1,65 +1,49 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://unistyl.es/), etc.
- */
-
-import '@/global.css';
-
-import { Platform } from 'react-native';
-
-export const Colors = {
-  light: {
-    text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
-    textSecondary: '#60646C',
-  },
-  dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
-  },
+export const colors = {
+  sky: '#79D2FF',
+  skyDeep: '#3DB4F5',
+  sun: '#FFD23F',
+  cream: '#FFF6D2',
+  card: '#FFFFFF',
+  ink: '#1C1A17',
+  muted: '#5C564C',
+  peach: '#FFC48A',
+  coral: '#FF5A45',
+  mint: '#2ED389',
+  mintSoft: '#D9FFE9',
+  grape: '#7A5CFF',
+  lilac: '#E6DEFF',
+  pink: '#FF8CB3',
+  paper: '#FFFDF8',
+  yellow: '#FFD23F',
+  grass: '#8ADB5E',
+  grassDeep: '#55BF52',
+  bg: '#79D2FF',
+  bgDeep: '#FFE7A0',
+  line: '#1C1A17',
+  orange: '#FFD23F',
+  orangeDeep: '#E4532A',
+  orangeSoft: '#FFE7A3',
+  violet: '#7A5CFF',
+  teal: '#14A86A',
+  tealSoft: '#D9FFE9',
+  danger: '#FF5A45',
 } as const;
 
-export type ThemeColor = keyof typeof Colors.light & keyof typeof Colors.dark;
-
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: 'var(--font-display)',
-    serif: 'var(--font-serif)',
-    rounded: 'var(--font-rounded)',
-    mono: 'var(--font-mono)',
-  },
-});
-
-export const Spacing = {
-  half: 2,
-  one: 4,
-  two: 8,
-  three: 16,
-  four: 24,
-  five: 32,
-  six: 64,
+export const fonts = {
+  regular: 'Fredoka_400Regular',
+  semi: 'Fredoka_500Medium',
+  bold: 'Fredoka_600SemiBold',
+  extra: 'Fredoka_700Bold',
+  black: 'Fredoka_700Bold',
 } as const;
 
-export const BottomTabInset = Platform.select({ ios: 50, android: 80 }) ?? 0;
-export const MaxContentWidth = 800;
+export const palette = [
+  '#FF5A45',
+  '#FF8A1E',
+  '#FFD23F',
+  '#2ED389',
+  '#3DB4F5',
+  '#7A5CFF',
+  '#FF8CB3',
+  '#1C1A17',
+] as const;

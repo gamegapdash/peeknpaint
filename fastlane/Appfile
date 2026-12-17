@@ -1,0 +1,6 @@
+app_identifier(ENV.fetch("EXPO_PUBLIC_PACKAGE_ID", "au.com.sourcecode.peeknpaint"))
+team_id(ENV["APPLE_TEAM_ID"]) if ENV["APPLE_TEAM_ID"]
+apple_id(ENV["APPLE_ID"]) if ENV["APPLE_ID"]
+
+json_key_file(ENV["GOOGLE_PLAY_SERVICE_ACCOUNT_JSON"]) if ENV["GOOGLE_PLAY_SERVICE_ACCOUNT_JSON"]
+package_name(ENV.fetch("EXPO_PUBLIC_PACKAGE_ID", "au.com.sourcecode.peeknpaint"))

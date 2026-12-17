@@ -9,14 +9,13 @@ dist/
 web-build/
 expo-env.d.ts
 
+# Temp / intermediate build artifacts
+.tmp-boot/
+*.rgba
+
 # Native
 .kotlin/
 *.orig.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
 
 # Metro
 .metro-health-check*
@@ -30,14 +29,38 @@ yarn-error.*
 .DS_Store
 *.pem
 
-# local env files
-.env*.local
+# local env files — only .env.example is tracked
+.env
+.env.*
+!.env.example
+
+# credentials / signing material (private secrets repo)
+/certs/
+/keys.txt
+
+# Native secrets / signing
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.ipa
+*.aab
+*.apk
+*.keystore
 
 # typescript
 *.tsbuildinfo
 
 example
 
-# generated native folders
-/ios
-/android
+# CNG — regenerate with `npm run prebuild`
+/ios/
+/android/
+
+# Ruby / Fastlane
+/vendor/bundle/
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
